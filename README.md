@@ -207,7 +207,7 @@ The project includes:
 
 **Prince Raj**
 
-GitHub: [https://github.com/your-github-username](https://github.com/prince12raj/forgottendoseMlmodel)
+GitHub: [https://github.com/prince12raj/forgottendoseMlmodel](https://github.com/prince12raj/forgottendoseMlmodel)
 
 ---
 
